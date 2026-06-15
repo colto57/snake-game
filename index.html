@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="description" content="A classic Snake game built with vanilla JavaScript. Play in your browser!" />
+  <title>Snake — colto57</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🐍</span>
+        <h1>Snake</h1>
+      </div>
+      <p class="tagline">Eat. Grow. Don't crash.</p>
+    </header>
+
+    <main class="game-panel">
+      <div class="hud">
+        <div class="stat">
+          <span class="stat-label">Score</span>
+          <span class="stat-value" id="score">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Best</span>
+          <span class="stat-value" id="high-score">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Speed</span>
+          <span class="stat-value" id="speed-level">1</span>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="game-canvas" width="400" height="400" aria-label="Snake game board"></canvas>
+        <div class="overlay" id="overlay" hidden>
+          <div class="overlay-card">
+            <h2 id="overlay-title">Snake</h2>
+            <p id="overlay-message">Press Space or tap Start to play</p>
+            <button class="btn btn-primary" id="start-btn" type="button">Start Game</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-hint" aria-hidden="true">
+        <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move
+        · <kbd>Space</kbd> pause · <kbd>R</kbd> restart
+      </div>
+
+      <div class="touch-controls" id="touch-controls" aria-label="Directional controls">
+        <button class="d-pad d-up" data-dir="up" type="button" aria-label="Move up">▲</button>
+        <button class="d-pad d-left" data-dir="left" type="button" aria-label="Move left">◀</button>
+        <button class="d-pad d-down" data-dir="down" type="button" aria-label="Move down">▼</button>
+        <button class="d-pad d-right" data-dir="right" type="button" aria-label="Move right">▶</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <a href="https://github.com/colto57/snake-game" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </footer>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
